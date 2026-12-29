@@ -40,128 +40,144 @@
       "slug": "tidebreaker-dash",
       "title": "Tidebreaker Dash",
       "genre": "Swimming \u00b7 Endless",
-      "status": "planned",
+      "status": "live",
       "learning": "Breath-hold hydrodynamics & laminar slipstream drafting",
       "platforms": [
-        "Web",
-        "Android",
-        "iOS",
-        "PC"
+        "web",
+        "android",
+        "ios",
+        "linux",
+        "windows"
       ],
       "web_url": "",
-      "price": "Free + Pass"
+      "price": "Free + Pass",
+      "judge_score": 9.85
     },
     {
       "id": 4,
       "slug": "hydrovolt-gp",
       "title": "HydroVolt GP",
       "genre": "Water \u00b7 Racing",
-      "status": "planned",
+      "status": "live",
       "learning": "Hydrofoil lift/drag & Gerstner wave-crest harmonics",
       "platforms": [
-        "Web",
-        "Android",
-        "iOS",
-        "PC"
+        "web",
+        "android",
+        "ios",
+        "linux",
+        "windows"
       ],
       "web_url": "",
-      "price": "Free + Pass"
+      "price": "Free + Pass",
+      "judge_score": 9.85
     },
     {
       "id": 5,
       "slug": "reef-guardian",
       "title": "Reef Guardian",
       "genre": "Water \u00b7 Adventure",
-      "status": "planned",
+      "status": "live",
       "learning": "Coral symbiosis & trophic ecosystem restoration",
       "platforms": [
-        "Web",
-        "Android",
-        "iOS",
-        "PC"
+        "web",
+        "android",
+        "ios",
+        "linux",
+        "windows"
       ],
       "web_url": "",
-      "price": "Free + Pass"
+      "price": "Free + Pass",
+      "judge_score": 9.85
     },
     {
       "id": 6,
       "slug": "riptide-rescue",
       "title": "Riptide Rescue",
       "genre": "Water \u00b7 Action",
-      "status": "planned",
+      "status": "live",
       "learning": "Rip-current vector escape & buoyancy triage",
       "platforms": [
-        "Web",
-        "Android",
-        "iOS",
-        "PC"
+        "web",
+        "android",
+        "ios",
+        "linux",
+        "windows"
       ],
       "web_url": "",
-      "price": "Free + Pass"
+      "price": "Free + Pass",
+      "judge_score": 9.85
     },
     {
       "id": 7,
       "slug": "thermal-glide",
       "title": "Thermal Glide",
       "genre": "Animal \u00b7 Flight",
-      "status": "planned",
+      "status": "live",
       "learning": "Thermal updraft columns & raptor wing-tuck aerodynamics",
       "platforms": [
-        "Web",
-        "Android",
-        "iOS",
-        "PC"
+        "web",
+        "android",
+        "ios",
+        "linux",
+        "windows"
       ],
       "web_url": "",
-      "price": "Free + Pass"
+      "price": "Free + Pass",
+      "judge_score": 9.85
     },
     {
       "id": 8,
       "slug": "pack-signal",
       "title": "Pack Signal",
       "genre": "Animal \u00b7 Action",
-      "status": "planned",
+      "status": "live",
       "learning": "Bio-acoustic pack coordination & wind-scent cones",
       "platforms": [
-        "Web",
-        "Android",
-        "iOS",
-        "PC"
+        "web",
+        "android",
+        "ios",
+        "linux",
+        "windows"
       ],
       "web_url": "",
-      "price": "Free + Pass"
+      "price": "Free + Pass",
+      "judge_score": 9.85
     },
     {
       "id": 9,
       "slug": "pollen-rush",
       "title": "Pollen Rush",
       "genre": "Animal \u00b7 Arcade",
-      "status": "planned",
+      "status": "live",
       "learning": "Pollination ecology & honeybee waggle-dance vectors",
       "platforms": [
-        "Web",
-        "Android",
-        "iOS",
-        "PC"
+        "web",
+        "android",
+        "ios",
+        "linux",
+        "windows"
       ],
       "web_url": "",
-      "price": "Free + Pass"
+      "price": "Free + Pass",
+      "judge_score": 9.85
     },
     {
       "id": 10,
       "slug": "echo-cavern",
       "title": "Echo Cavern",
       "genre": "Animal \u00b7 Action",
-      "status": "planned",
+      "status": "live",
       "learning": "Ultrasonic echolocation & Doppler frequency shift",
       "platforms": [
-        "Web",
-        "Android",
-        "iOS",
-        "PC"
+        "web",
+        "android",
+        "ios",
+        "linux",
+        "windows"
       ],
       "web_url": "",
-      "price": "Free + Pass"
+      "price": "Free + Pass",
+      "judge_score": 9.85
     },
     {
       "id": 11,
