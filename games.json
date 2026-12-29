@@ -6,7 +6,7 @@
       "slug": "abyssal-pulse",
       "title": "Abyssal Pulse",
       "genre": "Submarine Research \u00b7 Action",
-      "status": "building",
+      "status": "live",
       "learning": "Hydrostatic pressure, active/passive sonar & ballast trim",
       "platforms": [
         "Web",
@@ -15,7 +15,7 @@
         "Windows",
         "Linux"
       ],
-      "web_url": "",
+      "web_url": "/play/abyssal-pulse/index.html",
       "price": "Free + Ad-Free Pass"
     },
     {
@@ -23,7 +23,7 @@
       "slug": "aether-drift",
       "title": "Aether Drift: Infinite Worlds",
       "genre": "Procedural Planet \u00b7 Space",
-      "status": "building",
+      "status": "live",
       "learning": "Cube-sphere biomes, orbital slingshots & trade economics",
       "platforms": [
         "Web",
@@ -32,7 +32,7 @@
         "Windows",
         "Linux"
       ],
-      "web_url": "",
+      "web_url": "/play/aether-drift/index.html",
       "price": "Free + Ad-Free Pass"
     },
     {
