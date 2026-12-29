@@ -1,5 +1,6 @@
 const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":809644,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
+if (!window.isSecureContext) { GODOT_CONFIG.args = (GODOT_CONFIG.args || []).concat(['--audio-driver', 'Dummy']); }
 const engine = new Engine(GODOT_CONFIG);
 
 (function () {
@@ -53,7 +54,8 @@ const engine = new Engine(GODOT_CONFIG);
 		threads: GODOT_THREADS_ENABLED,
 	});
 
-	if (missing.length !== 0) {
+	const criticalMissing = missing.filter((m) => !String(m).includes('Secure Context'));
+	if (criticalMissing.length !== 0) {
 		if (GODOT_CONFIG['serviceWorker'] && GODOT_CONFIG['ensureCrossOriginIsolationHeaders'] && 'serviceWorker' in navigator) {
 			let serviceWorkerRegistrationPromise;
 			try {
