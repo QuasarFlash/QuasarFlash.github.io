@@ -1,2 +1,281 @@
-Hello World
-How are you?
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>QuasarFlash Studio — Cross-Platform Interactive Games &amp; Direct Shop</title>
+<meta name="description" content="Original commercial-safe Godot 4 + Blender 5 games built for Web, Android, iOS, Windows, and Linux with adaptive skill curves and direct creator support."/>
+<style>
+:root {
+  --paper: #f6f3ec;
+  --paper-2: #ede8dc;
+  --ink: #141518;
+  --ink-muted: #525660;
+  --rule: #d5cfc1;
+  --accent: #c84220;
+  --accent-ink: #ffffff;
+  --ok: #1d6b45;
+  --font-serif: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+[data-theme="dark"] {
+  --paper: #121316;
+  --paper-2: #1a1c21;
+  --ink: #efece4;
+  --ink-muted: #a1a6b0;
+  --rule: #2b2e36;
+  --accent: #e05a36;
+  --accent-ink: #121316;
+  --ok: #3ea873;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--ink); text-underline-offset: 3px; }
+a:hover { color: var(--accent); }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+header.site-nav {
+  position: sticky; top: 0; z-index: 20;
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule);
+}
+.nav-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; padding: 14px 0; flex-wrap: wrap;
+}
+.brand {
+  display: flex; align-items: baseline; gap: 10px;
+  text-decoration: none; font-weight: 700; letter-spacing: -0.02em; font-size: 17px;
+}
+.brand span.mark {
+  display: inline-block; width: 10px; height: 10px; background: var(--accent);
+}
+.nav-links { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; font-size: 14px; }
+.nav-links a { text-decoration: none; color: var(--ink-muted); font-weight: 500; }
+.nav-links a:hover, .nav-links a.active { color: var(--ink); }
+.theme-btn {
+  background: transparent; border: 1px solid var(--rule); color: var(--ink);
+  padding: 6px 10px; border-radius: 4px; font-size: 12px; cursor: pointer; font-family: var(--font-mono);
+}
+.hero {
+  padding: 72px 0 48px;
+  border-bottom: 1px solid var(--rule);
+  display: grid; grid-template-columns: 1.5fr 1fr; gap: 40px; align-items: end;
+}
+@media (max-width: 780px) { .hero { grid-template-columns: 1fr; padding: 44px 0 32px; gap: 24px; } }
+.eyebrow {
+  font-family: var(--font-mono); font-size: 12px; text-transform: uppercase;
+  letter-spacing: 0.08em; color: var(--accent); margin-bottom: 12px;
+}
+h1 {
+  font-family: var(--font-serif); font-weight: 600;
+  font-size: clamp(34px, 5vw, 56px); line-height: 1.08; letter-spacing: -0.025em;
+  margin: 0 0 18px;
+}
+.lead { font-size: 17px; color: var(--ink-muted); margin: 0 0 24px; max-width: 58ch; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn-primary {
+  display: inline-block; background: var(--accent); color: var(--accent-ink);
+  text-decoration: none; padding: 11px 18px; border-radius: 4px; font-weight: 600; font-size: 14px;
+}
+.btn-primary:hover { opacity: 0.9; color: var(--accent-ink); }
+.btn-ghost {
+  display: inline-block; border: 1px solid var(--ink); color: var(--ink);
+  text-decoration: none; padding: 10px 16px; border-radius: 4px; font-weight: 600; font-size: 14px;
+}
+.spec-list { border-top: 2px solid var(--ink); padding-top: 16px; font-size: 13.5px; }
+.spec-row {
+  display: flex; justify-content: space-between; gap: 12px;
+  padding: 9px 0; border-bottom: 1px solid var(--rule);
+}
+.spec-row dt { color: var(--ink-muted); font-family: var(--font-mono); font-size: 12px; }
+.spec-row dd { margin: 0; font-weight: 600; text-align: right; }
+
+section.band { padding: 52px 0; border-bottom: 1px solid var(--rule); }
+.sec-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
+h2 { font-family: var(--font-serif); font-size: 28px; margin: 0; letter-spacing: -0.015em; }
+.filters { display: flex; gap: 8px; flex-wrap: wrap; }
+.fbtn {
+  background: transparent; border: 1px solid var(--rule); color: var(--ink-muted);
+  padding: 6px 11px; border-radius: 3px; font-size: 12.5px; cursor: pointer; font-family: var(--font-mono);
+}
+.fbtn.active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+.catalog-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.catalog-table th {
+  text-align: left; font-family: var(--font-mono); font-size: 11.5px; text-transform: uppercase;
+  letter-spacing: 0.06em; color: var(--ink-muted); padding: 10px 10px 10px 0;
+  border-bottom: 2px solid var(--ink);
+}
+.catalog-table td { padding: 14px 10px 14px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.tag {
+  display: inline-block; font-family: var(--font-mono); font-size: 11px;
+  padding: 2px 7px; border: 1px solid var(--rule); border-radius: 3px;
+}
+.tag.live { border-color: var(--ok); color: var(--ok); font-weight: 600; }
+.tag.building { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+
+.shop-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 36px; align-items: start; }
+@media (max-width: 780px) { .shop-grid { grid-template-columns: 1fr; } }
+.shop-offer { background: var(--paper-2); padding: 24px; border-left: 3px solid var(--accent); }
+.shop-offer h3 { margin: 0 0 8px; font-family: var(--font-serif); font-size: 22px; }
+.prose { max-width: 74ch; }
+.prose h1 { font-size: 36px; }
+.prose h2 { font-size: 21px; margin-top: 28px; }
+footer { padding: 32px 0 48px; font-size: 13px; color: var(--ink-muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
+</style>
+
+<script>
+(function(){
+  const saved = localStorage.getItem('qf_theme');
+  if (saved) document.documentElement.setAttribute('data-theme', saved);
+  window.toggleTheme = function(){
+    const cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', cur);
+    localStorage.setItem('qf_theme', cur);
+  };
+})();
+</script>
+
+</head>
+<body>
+<header class="site-nav"><div class="wrap nav-inner">
+  <a class="brand" href="/"><span class="mark"></span>QuasarFlash Studio</a>
+  <nav class="nav-links">
+    <a href="#catalog" class="active">Games Catalog</a>
+    <a href="#shop">Direct Shop</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/support.html">Support</a>
+    <button class="theme-btn" onclick="toggleTheme()" aria-label="Toggle color theme">Theme</button>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">QuasarFlash Interactive · Godot 4.7 + Blender 5.3</div>
+      <h1>Physics-first games built to reward curiosity and skill.</h1>
+      <p class="lead">Twenty cross-platform titles spanning deep-sea submarine research, procedural planet exploration, aquatic racing, animal ecology, and precision arcade loops. Engineered with adaptive novice-to-master difficulty and full keyboard, gamepad, and mobile touch controls.</p>
+      <div class="cta-row">
+        <a class="btn-primary" href="#catalog">Explore the 20-Game Slate</a>
+        <a class="btn-ghost" href="#shop">Direct Creator Shop</a>
+      </div>
+    </div>
+    <dl class="spec-list">
+      <div class="spec-row"><dt>Engine</dt><dd>Godot 4.7.2 (C# + GDScript)</dd></div>
+      <div class="spec-row"><dt>3D &amp; Trailers</dt><dd>Blender 5.3.1 Original Assets</dd></div>
+      <div class="spec-row"><dt>Platforms</dt><dd>Android · iOS · Web · PC</dd></div>
+      <div class="spec-row"><dt>Ad Verification</dt><dd><a href="/app-ads.txt">app-ads.txt verified</a></dd></div>
+      <div class="spec-row"><dt>Legal &amp; Safety</dt><dd><a href="/privacy.html">UMP / ATT Compliant</a></dd></div>
+    </dl>
+  </section>
+
+  <section class="band" id="catalog">
+    <div class="sec-head">
+      <h2>20-Game Portfolio</h2>
+      <div class="filters" id="genreFilters">
+        <button class="fbtn active" data-f="ALL">All (20)</button>
+        <button class="fbtn" data-f="Water">Water &amp; Sub</button>
+        <button class="fbtn" data-f="Space">Space &amp; Planets</button>
+        <button class="fbtn" data-f="Animal">Animals</button>
+        <button class="fbtn" data-f="Racing">Racing &amp; Endless</button>
+        <button class="fbtn" data-f="Action">Action &amp; Systems</button>
+      </div>
+    </div>
+    <div style="overflow-x:auto;">
+      <table class="catalog-table">
+        <thead>
+          <tr><th>#</th><th>Title &amp; Genre</th><th>Insightful Mechanic</th><th>Status</th><th>Play / Get</th></tr>
+        </thead>
+        <tbody id="catalogBody"><tr><td colspan="5">Loading catalog...</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="band" id="shop">
+    <div class="sec-head"><h2>Direct-to-Consumer Creator Shop</h2></div>
+    <div class="shop-grid">
+      <div>
+        <p style="margin-top:0;">Buying directly supports development without heavy app-store commissions. Direct purchases and studio passes are processed via Merchant-of-Record checkout (automatic global VAT/tax handling) and unlock desktop builds, private release channels, and ad-free entitlements.</p>
+        <ul style="padding-left:18px;color:var(--ink-muted);">
+          <li><strong>Mobile (Android &amp; iOS):</strong> Free to play with opt-in rewarded ads; optional Ad-Free Pass available directly.</li>
+          <li><strong>PC &amp; Web (itch.io / Epic Games Store / Steam):</strong> Native high-FPS builds with full keyboard &amp; controller support.</li>
+          <li><strong>Developers &amp; Supporters:</strong> Sponsor open tools or access private release tiers directly on GitHub.</li>
+        </ul>
+      </div>
+      <div class="shop-offer">
+        <div class="eyebrow" style="margin-bottom:6px;">Direct Support · Zero Middleman Markup</div>
+        <h3>QuasarFlash Studio Channels</h3>
+        <p style="font-size:14px;color:var(--ink-muted);margin:0 0 16px;">Checkout links activate automatically as each game clears Dual-Judge 9.8/10 QA and store packaging.</p>
+        <div class="cta-row">
+          <a class="btn-primary" href="https://github.com/sponsors/QuasarFlash" target="_blank" rel="noopener">GitHub Sponsors</a>
+          <a class="btn-ghost" href="https://quasarflash.itch.io" target="_blank" rel="noopener">itch.io Storefront</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div>© 2026 QuasarFlash Studio. All games &amp; original Blender assets commercially licensed by QuasarFlash.</div>
+  <nav>
+    <a href="/privacy.html">Privacy Policy</a>
+    <a href="/terms.html">Terms of Service</a>
+    <a href="/support.html">Support &amp; Data Deletion</a>
+    <a href="/app-ads.txt">app-ads.txt</a>
+  </nav>
+</footer>
+
+<script>
+let GAMES = [];
+let FILTER = 'ALL';
+function matchesFilter(g) {
+  if (FILTER === 'ALL') return true;
+  const s = (g.genre + ' ' + g.title).toLowerCase();
+  if (FILTER === 'Water') return /water|sub|swim/.test(s);
+  if (FILTER === 'Space') return /space|planet|orbit/.test(s);
+  if (FILTER === 'Animal') return /animal/.test(s);
+  if (FILTER === 'Racing') return /rac|endless|runner|speed/.test(s);
+  if (FILTER === 'Action') return /action|arena|optics|rhythm|survival|time/.test(s);
+  return true;
+}
+function render() {
+  const tbody = document.getElementById('catalogBody');
+  const list = GAMES.filter(matchesFilter);
+  tbody.innerHTML = list.map(g => {
+    const stCls = g.status === 'live' ? 'live' : (g.status === 'building' ? 'building' : '');
+    const stLabel = g.status === 'live' ? 'Playable Now' : (g.status === 'building' ? 'In Active Build' : 'Planned');
+    const action = g.web_url
+      ? `<a class="btn-primary" style="padding:6px 11px;font-size:12px;" href="${g.web_url}">Play Web</a>`
+      : `<span style="font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);">${g.platforms.join(' · ')}</span>`;
+    return `<tr id="game-${g.slug}">
+      <td style="font-family:var(--font-mono);color:var(--ink-muted);">${String(g.id).padStart(2,'0')}</td>
+      <td><strong>${g.title}</strong><br/><span style="font-size:12.5px;color:var(--ink-muted);">${g.genre}</span></td>
+      <td style="max-width:340px;">${g.learning}</td>
+      <td><span class="tag ${stCls}">${stLabel}</span></td>
+      <td>${action}</td>
+    </tr>`;
+  }).join('');
+}
+document.querySelectorAll('#genreFilters .fbtn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#genreFilters .fbtn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    FILTER = btn.dataset.f;
+    render();
+  });
+});
+fetch('/games.json').then(r => r.json()).then(d => { GAMES = d.games || []; render(); });
+</script>
+</body>
+</html>

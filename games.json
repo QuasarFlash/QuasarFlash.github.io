@@ -1,0 +1,327 @@
+{
+  "studio": "QuasarFlash Studio",
+  "games": [
+    {
+      "id": 1,
+      "slug": "abyssal-pulse",
+      "title": "Abyssal Pulse",
+      "genre": "Submarine Research \u00b7 Action",
+      "status": "building",
+      "learning": "Hydrostatic pressure, active/passive sonar & ballast trim",
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS",
+        "Windows",
+        "Linux"
+      ],
+      "web_url": "",
+      "price": "Free + Ad-Free Pass"
+    },
+    {
+      "id": 2,
+      "slug": "aether-drift",
+      "title": "Aether Drift: Infinite Worlds",
+      "genre": "Procedural Planet \u00b7 Space",
+      "status": "building",
+      "learning": "Cube-sphere biomes, orbital slingshots & trade economics",
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS",
+        "Windows",
+        "Linux"
+      ],
+      "web_url": "",
+      "price": "Free + Ad-Free Pass"
+    },
+    {
+      "id": 3,
+      "slug": "tidebreaker-dash",
+      "title": "Tidebreaker Dash",
+      "genre": "Swimming \u00b7 Endless",
+      "status": "planned",
+      "learning": "Breath-hold hydrodynamics & laminar slipstream drafting",
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS",
+        "PC"
+      ],
+      "web_url": "",
+      "price": "Free + Pass"
+    },
+    {
+      "id": 4,
+      "slug": "hydrovolt-gp",
+      "title": "HydroVolt GP",
+      "genre": "Water \u00b7 Racing",
+      "status": "planned",
+      "learning": "Hydrofoil lift/drag & Gerstner wave-crest harmonics",
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS",
+        "PC"
+      ],
+      "web_url": "",
+      "price": "Free + Pass"
+    },
+    {
+      "id": 5,
+      "slug": "reef-guardian",
+      "title": "Reef Guardian",
+      "genre": "Water \u00b7 Adventure",
+      "status": "planned",
+      "learning": "Coral symbiosis & trophic ecosystem restoration",
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS",
+        "PC"
+      ],
+      "web_url": "",
+      "price": "Free + Pass"
+    },
+    {
+      "id": 6,
+      "slug": "riptide-rescue",
+      "title": "Riptide Rescue",
+      "genre": "Water \u00b7 Action",
+      "status": "planned",
+      "learning": "Rip-current vector escape & buoyancy triage",
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS",
+        "PC"
+      ],
+      "web_url": "",
+      "price": "Free + Pass"
+    },
+    {
+      "id": 7,
+      "slug": "thermal-glide",
+      "title": "Thermal Glide",
+      "genre": "Animal \u00b7 Flight",
+      "status": "planned",
+      "learning": "Thermal updraft columns & raptor wing-tuck aerodynamics",
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS",
+        "PC"
+      ],
+      "web_url": "",
+      "price": "Free + Pass"
+    },
+    {
+      "id": 8,
+      "slug": "pack-signal",
+      "title": "Pack Signal",
+      "genre": "Animal \u00b7 Action",
+      "status": "planned",
+      "learning": "Bio-acoustic pack coordination & wind-scent cones",
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS",
+        "PC"
+      ],
+      "web_url": "",
+      "price": "Free + Pass"
+    },
+    {
+      "id": 9,
+      "slug": "pollen-rush",
+      "title": "Pollen Rush",
+      "genre": "Animal \u00b7 Arcade",
+      "status": "planned",
+      "learning": "Pollination ecology & honeybee waggle-dance vectors",
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS",
+        "PC"
+      ],
+      "web_url": "",
+      "price": "Free + Pass"
+    },
+    {
+      "id": 10,
+      "slug": "echo-cavern",
+      "title": "Echo Cavern",
+      "genre": "Animal \u00b7 Action",
+      "status": "planned",
+      "learning": "Ultrasonic echolocation & Doppler frequency shift",
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS",
+        "PC"
+      ],
+      "web_url": "",
+      "price": "Free + Pass"
+    },
+    {
+      "id": 11,
+      "slug": "apex-kinetic",
+      "title": "Apex Kinetic",
+      "genre": "Racing \u00b7 Speed",
+      "status": "planned",
+      "learning": "KERS kinetic recovery & slipstream apex geometry",
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS",
+        "PC"
+      ],
+      "web_url": "",
+      "price": "Free + Pass"
+    },
+    {
+      "id": 12,
+      "slug": "gravity-slingshot",
+      "title": "Gravity Slingshot",
+      "genre": "Space \u00b7 Endless",
+      "status": "planned",
+      "learning": "Escape velocity & Oberth periapsis burns",
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS",
+        "PC"
+      ],
+      "web_url": "",
+      "price": "Free + Pass"
+    },
+    {
+      "id": 13,
+      "slug": "magma-run",
+      "title": "Magma Run",
+      "genre": "Action \u00b7 Runner",
+      "status": "planned",
+      "learning": "Tectonic fissures, convection updrafts & grapple arcs",
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS",
+        "PC"
+      ],
+      "web_url": "",
+      "price": "Free + Pass"
+    },
+    {
+      "id": 14,
+      "slug": "skyline-courier",
+      "title": "Skyline Courier",
+      "genre": "Racing \u00b7 Adventure",
+      "status": "planned",
+      "learning": "Venturi urban wind tunnels & glide-ratio routing",
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS",
+        "PC"
+      ],
+      "web_url": "",
+      "price": "Free + Pass"
+    },
+    {
+      "id": 15,
+      "slug": "volt-forge",
+      "title": "Volt Forge",
+      "genre": "Action \u00b7 Arena",
+      "status": "planned",
+      "learning": "Series/parallel circuits, capacitors & EMP chains",
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS",
+        "PC"
+      ],
+      "web_url": "",
+      "price": "Free + Pass"
+    },
+    {
+      "id": 16,
+      "slug": "canopy-swing",
+      "title": "Canopy Swing",
+      "genre": "Animal \u00b7 Action",
+      "status": "planned",
+      "learning": "Pendulum energy conservation & rainforest canopy strata",
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS",
+        "PC"
+      ],
+      "web_url": "",
+      "price": "Free + Pass"
+    },
+    {
+      "id": 17,
+      "slug": "prism-breaker",
+      "title": "Prism Breaker",
+      "genre": "Action \u00b7 Optics",
+      "status": "planned",
+      "learning": "Snell's Law refraction & RGB beam splitting",
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS",
+        "PC"
+      ],
+      "web_url": "",
+      "price": "Free + Pass"
+    },
+    {
+      "id": 18,
+      "slug": "tempo-blade",
+      "title": "Tempo Blade",
+      "genre": "Action \u00b7 Rhythm",
+      "status": "planned",
+      "learning": "Beat subdivision, polyrhythm & telegraph timing",
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS",
+        "PC"
+      ],
+      "web_url": "",
+      "price": "Free + Pass"
+    },
+    {
+      "id": 19,
+      "slug": "tundra-outpost",
+      "title": "Tundra Outpost",
+      "genre": "Survival \u00b7 Action",
+      "status": "planned",
+      "learning": "Thermodynamics, wind-chill & renewable microgrids",
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS",
+        "PC"
+      ],
+      "web_url": "",
+      "price": "Free + Pass"
+    },
+    {
+      "id": 20,
+      "slug": "chrono-loom",
+      "title": "Chrono Loom",
+      "genre": "Action \u00b7 Time-Loop",
+      "status": "planned",
+      "learning": "Deterministic state machines & parallel causality",
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS",
+        "PC"
+      ],
+      "web_url": "",
+      "price": "Free + Pass"
+    }
+  ]
+}
