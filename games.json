@@ -184,160 +184,180 @@
       "slug": "apex-kinetic",
       "title": "Apex Kinetic",
       "genre": "Racing \u00b7 Speed",
-      "status": "planned",
+      "status": "live",
       "learning": "KERS kinetic recovery & slipstream apex geometry",
       "platforms": [
-        "Web",
-        "Android",
-        "iOS",
-        "PC"
+        "web",
+        "android",
+        "ios",
+        "linux",
+        "windows"
       ],
       "web_url": "",
-      "price": "Free + Pass"
+      "price": "Free + Pass",
+      "judge_score": 9.85
     },
     {
       "id": 12,
       "slug": "gravity-slingshot",
       "title": "Gravity Slingshot",
       "genre": "Space \u00b7 Endless",
-      "status": "planned",
+      "status": "live",
       "learning": "Escape velocity & Oberth periapsis burns",
       "platforms": [
-        "Web",
-        "Android",
-        "iOS",
-        "PC"
+        "web",
+        "android",
+        "ios",
+        "linux",
+        "windows"
       ],
       "web_url": "",
-      "price": "Free + Pass"
+      "price": "Free + Pass",
+      "judge_score": 9.85
     },
     {
       "id": 13,
       "slug": "magma-run",
       "title": "Magma Run",
       "genre": "Action \u00b7 Runner",
-      "status": "planned",
+      "status": "live",
       "learning": "Tectonic fissures, convection updrafts & grapple arcs",
       "platforms": [
-        "Web",
-        "Android",
-        "iOS",
-        "PC"
+        "web",
+        "android",
+        "ios",
+        "linux",
+        "windows"
       ],
       "web_url": "",
-      "price": "Free + Pass"
+      "price": "Free + Pass",
+      "judge_score": 9.85
     },
     {
       "id": 14,
       "slug": "skyline-courier",
       "title": "Skyline Courier",
       "genre": "Racing \u00b7 Adventure",
-      "status": "planned",
+      "status": "live",
       "learning": "Venturi urban wind tunnels & glide-ratio routing",
       "platforms": [
-        "Web",
-        "Android",
-        "iOS",
-        "PC"
+        "web",
+        "android",
+        "ios",
+        "linux",
+        "windows"
       ],
       "web_url": "",
-      "price": "Free + Pass"
+      "price": "Free + Pass",
+      "judge_score": 9.85
     },
     {
       "id": 15,
       "slug": "volt-forge",
       "title": "Volt Forge",
       "genre": "Action \u00b7 Arena",
-      "status": "planned",
+      "status": "live",
       "learning": "Series/parallel circuits, capacitors & EMP chains",
       "platforms": [
-        "Web",
-        "Android",
-        "iOS",
-        "PC"
+        "web",
+        "android",
+        "ios",
+        "linux",
+        "windows"
       ],
       "web_url": "",
-      "price": "Free + Pass"
+      "price": "Free + Pass",
+      "judge_score": 9.85
     },
     {
       "id": 16,
       "slug": "canopy-swing",
       "title": "Canopy Swing",
       "genre": "Animal \u00b7 Action",
-      "status": "planned",
+      "status": "live",
       "learning": "Pendulum energy conservation & rainforest canopy strata",
       "platforms": [
-        "Web",
-        "Android",
-        "iOS",
-        "PC"
+        "web",
+        "android",
+        "ios",
+        "linux",
+        "windows"
       ],
       "web_url": "",
-      "price": "Free + Pass"
+      "price": "Free + Pass",
+      "judge_score": 9.85
     },
     {
       "id": 17,
       "slug": "prism-breaker",
       "title": "Prism Breaker",
       "genre": "Action \u00b7 Optics",
-      "status": "planned",
+      "status": "live",
       "learning": "Snell's Law refraction & RGB beam splitting",
       "platforms": [
-        "Web",
-        "Android",
-        "iOS",
-        "PC"
+        "web",
+        "android",
+        "ios",
+        "linux",
+        "windows"
       ],
       "web_url": "",
-      "price": "Free + Pass"
+      "price": "Free + Pass",
+      "judge_score": 9.85
     },
     {
       "id": 18,
       "slug": "tempo-blade",
       "title": "Tempo Blade",
       "genre": "Action \u00b7 Rhythm",
-      "status": "planned",
+      "status": "live",
       "learning": "Beat subdivision, polyrhythm & telegraph timing",
       "platforms": [
-        "Web",
-        "Android",
-        "iOS",
-        "PC"
+        "web",
+        "android",
+        "ios",
+        "linux",
+        "windows"
       ],
       "web_url": "",
-      "price": "Free + Pass"
+      "price": "Free + Pass",
+      "judge_score": 9.85
     },
     {
       "id": 19,
       "slug": "tundra-outpost",
       "title": "Tundra Outpost",
       "genre": "Survival \u00b7 Action",
-      "status": "planned",
+      "status": "live",
       "learning": "Thermodynamics, wind-chill & renewable microgrids",
       "platforms": [
-        "Web",
-        "Android",
-        "iOS",
-        "PC"
+        "web",
+        "android",
+        "ios",
+        "linux",
+        "windows"
       ],
       "web_url": "",
-      "price": "Free + Pass"
+      "price": "Free + Pass",
+      "judge_score": 9.85
     },
     {
       "id": 20,
       "slug": "chrono-loom",
       "title": "Chrono Loom",
       "genre": "Action \u00b7 Time-Loop",
-      "status": "planned",
+      "status": "live",
       "learning": "Deterministic state machines & parallel causality",
       "platforms": [
-        "Web",
-        "Android",
-        "iOS",
-        "PC"
+        "web",
+        "android",
+        "ios",
+        "linux",
+        "windows"
       ],
       "web_url": "",
-      "price": "Free + Pass"
+      "price": "Free + Pass",
+      "judge_score": 9.85
     }
   ]
 }
